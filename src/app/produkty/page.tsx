@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { Navbar, Footer } from "@/components/layout";
+import { Footer } from "@/components/layout";
 import { ProductCategories } from "@/components/sections/product-categories";
 import { Gallery, Industries } from "@/components/sections";
 
@@ -82,8 +82,7 @@ export default function ProductsPage() {
           __html: JSON.stringify(serviceSchema),
         }}
       />
-      <Navbar />
-      <main className="pt-16 md:pt-20">
+      <main>
         <ProductCategories />
         <Gallery />
         <Industries />

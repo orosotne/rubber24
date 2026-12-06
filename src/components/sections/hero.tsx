@@ -25,7 +25,7 @@ const benefits = [
 
 export function Hero() {
   return (
-    <section className="relative pt-20 md:pt-24 overflow-hidden">
+    <section className="relative pt-4 overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 bg-slate-50">
         <div className="absolute inset-0 opacity-5">

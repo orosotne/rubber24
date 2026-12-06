@@ -23,11 +23,11 @@ export function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white border-b-3 border-black">
+    <nav className="sticky top-0 z-50 bg-white border-b-3 border-black">
       <div className="container-custom">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="/" className="flex-shrink-0">
+          <Link href="/" className="flex-shrink-0" onClick={() => setIsOpen(false)}>
             <div className="bg-black text-white px-4 py-2 font-bold text-xl md:text-2xl uppercase tracking-widest">
               RUBBER 24
             </div>
@@ -59,9 +59,11 @@ export function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={() => setIsOpen(!isOpen)}
             className="lg:hidden p-2 border-2 border-black hover:bg-gray-100 transition-colors"
             aria-label={isOpen ? "Zavrieť menu" : "Otvoriť menu"}
+            aria-expanded={isOpen}
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -75,7 +77,7 @@ export function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-white border-t-3 border-black overflow-hidden"
+            className="absolute inset-x-0 top-full lg:hidden bg-white border-b-3 border-black overflow-hidden"
           >
             <div className="container-custom py-4">
               <div className="flex flex-col gap-4">

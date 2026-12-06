@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { Navbar } from "@/components/layout";
+import { ProjectFundingBanner } from "@/components/layout/project-funding-banner";
 import "./globals.css";
 
 const inter = Inter({
@@ -194,7 +196,9 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${inter.variable} font-sans antialiased overflow-x-hidden`}>
+      <body className={`${inter.variable} font-sans antialiased overflow-x-clip`}>
+        <Navbar />
+        <ProjectFundingBanner />
         {children}
       </body>
     </html>

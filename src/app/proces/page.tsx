@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { Navbar, Footer } from "@/components/layout";
+import { Footer } from "@/components/layout";
 import { Process, Laboratory } from "@/components/sections";
 
 export const metadata: Metadata = {
@@ -53,8 +53,7 @@ export default function ProcessPage() {
           __html: JSON.stringify(howToSchema),
         }}
       />
-      <Navbar />
-      <main className="pt-16 md:pt-20">
+      <main>
         <Process />
         <Laboratory />
       </main>

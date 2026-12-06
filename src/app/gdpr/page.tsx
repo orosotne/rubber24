@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { Navbar, Footer } from "@/components/layout";
+import { Footer } from "@/components/layout";
 
 export const metadata: Metadata = {
   title: "GDPR | RUBBER 24",
@@ -10,7 +10,6 @@ export const metadata: Metadata = {
 export default function GDPRPage() {
   return (
     <>
-      <Navbar />
       <main className="min-h-screen bg-white">
         {/* Hero Section */}
         <section className="bg-black text-white py-16 md:py-24 border-b-4 border-orange-500">

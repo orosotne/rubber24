@@ -5,6 +5,7 @@ const quickLinks = [
   { href: "/o-nas", label: "O nás" },
   { href: "/produkty", label: "Riešenia" },
   { href: "/proces", label: "Proces" },
+  { href: "/projekty", label: "Projekty" },
   { href: "/kontakt", label: "Kontakt" },
 ];
 

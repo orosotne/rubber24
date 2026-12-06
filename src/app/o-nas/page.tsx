@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { Navbar, Footer } from "@/components/layout";
+import { Footer } from "@/components/layout";
 import { AboutInfo } from "@/components/sections/about-info";
 import { Quality } from "@/components/sections";
 
@@ -37,8 +37,7 @@ export default function AboutPage() {
           __html: JSON.stringify(aboutPageSchema),
         }}
       />
-      <Navbar />
-      <main className="pt-16 md:pt-20">
+      <main>
         <AboutInfo />
         <Quality />
       </main>

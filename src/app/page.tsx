@@ -1,11 +1,10 @@
-import { Navbar, Footer } from "@/components/layout";
+import { Footer } from "@/components/layout";
 import { Hero, Services } from "@/components/sections";
 import { CtaBanner } from "@/components/shared";
 
 export default function Home() {
   return (
     <>
-      <Navbar />
       <main>
         <Hero />
         <Services />
