@@ -5,13 +5,13 @@ import { Quality } from "@/components/sections";
 
 export const metadata: Metadata = {
   title: "O nás | RUBBER 24 - Vývoj gumových zmesí",
-  description: "RUBBER 24 s.r.o. pôsobí na slovenskom trhu od roku 2016. Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru.",
+  description: "RUBBER 24 s.r.o. pôsobí na slovenskom trhu od roku 2016. Vyvíjame gumové zmesi a receptúry na mieru a na vlastných lisoch z nich vyrábame hotové gumové výrobky.",
   alternates: {
     canonical: "https://rubber24.sk/o-nas",
   },
   openGraph: {
     title: "O nás | RUBBER 24 - Vývoj gumových zmesí",
-    description: "RUBBER 24 s.r.o. pôsobí na slovenskom trhu od roku 2016. Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru.",
+    description: "RUBBER 24 s.r.o. pôsobí na slovenskom trhu od roku 2016. Vyvíjame gumové zmesi a receptúry na mieru a na vlastných lisoch z nich vyrábame hotové gumové výrobky.",
     url: "https://rubber24.sk/o-nas",
   },
 };

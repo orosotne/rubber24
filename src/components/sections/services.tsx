@@ -57,7 +57,7 @@ export function Services() {
         <SectionHeader
           tag="Služby"
           title="Čo pre vás môžeme urobiť"
-          description="Komplexné služby od analýzy požiadaviek až po finálnu receptúru. Každý projekt riešime individuálne s dôrazom na presné technické parametre."
+          description="Komplexné služby od analýzy požiadaviek cez finálnu receptúru až po lisovanie hotových výrobkov. Každý projekt riešime individuálne s dôrazom na presné technické parametre."
           centered
         />
 

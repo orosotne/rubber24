@@ -4,13 +4,13 @@ import { Process, Laboratory } from "@/components/sections";
 
 export const metadata: Metadata = {
   title: "Proces a Laboratórium | RUBBER 24",
-  description: "Jasný proces od zadania po finálnu receptúru. Profesionálne laboratórne vybavenie na vývoj a testovanie gumových zmesí.",
+  description: "Jasný proces od zadania cez finálnu receptúru až po lisovanie hotových výrobkov. Profesionálne laboratórne vybavenie na vývoj a testovanie gumových zmesí.",
   alternates: {
     canonical: "https://rubber24.sk/proces",
   },
   openGraph: {
     title: "Proces a Laboratórium | RUBBER 24",
-    description: "Jasný proces od zadania po finálnu receptúru. Profesionálne laboratórne vybavenie na vývoj a testovanie gumových zmesí.",
+    description: "Jasný proces od zadania cez finálnu receptúru až po lisovanie hotových výrobkov. Profesionálne laboratórne vybavenie na vývoj a testovanie gumových zmesí.",
     url: "https://rubber24.sk/proces",
   },
 };
@@ -19,7 +19,7 @@ const howToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Proces vývoja gumových zmesí v RUBBER 24",
-  "description": "Jasný proces od zadania požiadavky po odovzdanie finálnej receptúry.",
+  "description": "Jasný proces od zadania požiadavky cez finálnu receptúru až po výrobu a dodanie hotových výrobkov.",
   "step": [
     {
       "@type": "HowToStep",
@@ -40,6 +40,11 @@ const howToSchema = {
       "@type": "HowToStep",
       "name": "Finálna receptúra",
       "text": "Po schválení odovzdáme kompletnú technickú dokumentáciu receptúry pripravenej na výrobu."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Výroba",
+      "text": "Výroba formy, lisovanie a vulkanizácia výrobkov, výstupná kontrola a dodanie hotových výrobkov."
     }
   ]
 };

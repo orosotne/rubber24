@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { SectionHeader, CtaBanner } from "@/components/shared";
-import { FileText, PenTool, TestTube, FileCheck, ArrowRight } from "lucide-react";
+import { FileText, PenTool, TestTube, FileCheck, Factory, ArrowRight } from "lucide-react";
 
 const steps = [
   {
@@ -29,6 +29,12 @@ const steps = [
     title: "Finálna receptúra",
     description: "Po schválení odovzdáme kompletnú technickú dokumentáciu receptúry pripravenej na výrobu.",
   },
+  {
+    number: "05",
+    icon: Factory,
+    title: "Výroba",
+    description: "Výroba formy, lisovanie a vulkanizácia výrobkov, výstupná kontrola a dodanie hotových výrobkov.",
+  },
 ];
 
 export function Process() {
@@ -38,12 +44,12 @@ export function Process() {
         <SectionHeader
           tag="Proces"
           title="Ako spolupracujeme"
-          description="Jasný a transparentný proces od prvého kontaktu po odovzdanie finálnej receptúry."
+          description="Jasný a transparentný proces od prvého kontaktu cez finálnu receptúru až po výrobu a dodanie hotových výrobkov."
           centered
         />
 
         {/* Steps */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 md:gap-8 mb-16">
           {steps.map((step, index) => (
             <motion.div
               key={step.number}
@@ -55,7 +61,7 @@ export function Process() {
             >
               {/* Connector line */}
               {index < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gray-200 z-0">
+                <div className="hidden xl:block absolute top-12 left-full w-full h-0.5 bg-gray-200 z-0">
                   <div className="absolute right-0 top-1/2 -translate-y-1/2">
                     <ArrowRight className="w-4 h-4 text-gray-300" />
                   </div>

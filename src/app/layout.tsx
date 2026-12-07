@@ -13,7 +13,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://rubber24.sk"),
   title: "RUBBER 24 | Vývoj gumových zmesí a receptúr na mieru",
-  description: "Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru. Od konzultácie po finálnu receptúru pre priemysel, automotive a námorné aplikácie.",
+  description: "Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové gumové výlisky – podošvy, rohože, tesnenia a ďalšie prvky pre priemysel, automotive a námorné aplikácie.",
   keywords: ["gumové zmesi", "vývoj receptúr", "gumové materiály", "priemyselná guma", "EPDM", "NBR", "silikón", "technická guma", "RUBBER 24"],
   authors: [{ name: "RUBBER 24 s.r.o." }],
   creator: "RUBBER 24 s.r.o.",
@@ -92,7 +92,7 @@ const organizationSchema = {
     "width": 1200,
     "height": 630
   },
-  "description": "Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru. Od roku 2016 dodávame materiálové riešenia pre priemysel, automotive a námorné aplikácie.",
+  "description": "Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové gumové výlisky. Od roku 2016 dodávame materiálové riešenia a výrobky pre priemysel, automotive a námorné aplikácie.",
   "foundingDate": "2016",
   "address": {
     "@type": "PostalAddress",

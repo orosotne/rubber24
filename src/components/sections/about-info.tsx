@@ -30,8 +30,16 @@ export function AboutInfo() {
               <p>
                 Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru – 
                 od jednoduchých materiálových riešení až po komplexné technické zmesi. 
-                Náš prístup je založený na precíznosti, flexibilite a priamej komunikácii 
+                Náš prístup je založený na precíznosti, flexibilite a priamej komunikácii
                 so zákazníkom.
+              </p>
+              <h3 className="heading-md text-black pt-2">Výroba a strojový park</h3>
+              <p>
+                Zmesi nielen vyvíjame, ale z nich aj sami vyrábame hotové gumové výrobky.
+                Náš strojový park tvoria dva lisy na lisovanie a vulkanizáciu gumy, na ktorých
+                vyrábame podošvy, rohože, tesnenia a ďalšie výlisky podľa potrieb zákazníka.
+                Celý proces tak máme pod kontrolou – od receptúry cez lisovanie až po
+                výstupnú kontrolu.
               </p>
             </div>
             

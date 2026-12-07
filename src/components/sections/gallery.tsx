@@ -6,19 +6,32 @@ import { SectionHeader } from "@/components/shared";
 
 const products = [
   {
-    title: "Prístavný nárazník",
-    description: "Vývoj zmesi odolnej voči morskej vode a UV žiareniu.",
-    image: "/generated/gallery-port-fender.png",
+    title: "Podošvy",
+    description: "Lisované gumové podošvy s protišmykovým dezénom zo zmesi navrhnutej na mieru.",
+    image: "/generated/gallery-soles.png",
   },
   {
-    title: "Gumová rohož",
-    description: "Receptúra s vysokou odolnosťou voči opotrebeniu a olejom.",
+    title: "Gumové rohože",
+    description: "Rohože lisované zo zmesi s vysokou odolnosťou voči opotrebeniu a olejom.",
     image: "/generated/gallery-rubber-mat.png",
   },
   {
-    title: "Technické tesnenie",
-    description: "Zmes s presnou tvrdosťou a chemickou odolnosťou.",
+    title: "Tesnenia",
+    description: "Technické tesnenia s presnou tvrdosťou a chemickou odolnosťou.",
     image: "/generated/gallery-seals.png",
+  },
+  {
+    title: "Výlisky na mieru",
+    description: "Ďalšie gumové prvky podľa výkresu alebo vzorky zákazníka.",
+    image: "/generated/gallery-custom-part.png",
+  },
+];
+
+const applications = [
+  {
+    title: "Prístavný nárazník",
+    description: "Vývoj zmesi odolnej voči morskej vode a UV žiareniu.",
+    image: "/generated/gallery-port-fender.png",
   },
   {
     title: "Ochranná zásterka",
@@ -40,11 +53,6 @@ const products = [
     description: "Receptúra s protišmykovou povrchovou úpravou.",
     image: "/generated/gallery-floor-covering.png",
   },
-  {
-    title: "Špeciálny komponent",
-    description: "Zákazkový vývoj zmesi podľa vašich požiadaviek.",
-    image: "/generated/gallery-custom-part.png",
-  },
 ];
 
 export function Gallery() {
@@ -52,9 +60,9 @@ export function Gallery() {
     <section className="section-light py-16 md:py-24">
       <div className="container-custom">
         <SectionHeader
-          tag="Vývoj receptúr"
-          title="Pre aké produkty vyvíjame zmesi"
-          description="Nevyrábame finálne výrobky – špecializujeme sa na vývoj receptúr a gumových zmesí na mieru. Tu sú ukážky produktov, pre ktoré sme vyvinuli optimálne materiálové riešenia."
+          tag="Výroba"
+          title="Čo vyrábame"
+          description="Vyvíjame gumové zmesi na mieru a z nich lisujeme hotové gumové výrobky – podošvy, rohože, tesnenia a ďalšie prvky podľa potrieb zákazníka."
           centered
         />
 
@@ -89,6 +97,41 @@ export function Gallery() {
           ))}
         </div>
 
+        <h3 className="heading-md mt-16 mb-6 text-center">
+          Zmesi vyvíjame aj pre ďalšie aplikácie
+        </h3>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          {applications.map((item, index) => (
+            <motion.div
+              key={item.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.4, delay: (index % 5) * 0.1 }}
+              className="bg-white border-2 border-black shadow-brutal-sm overflow-hidden group"
+            >
+              <div className="relative h-32 overflow-hidden">
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent transition-opacity duration-300 group-hover:from-black/50" />
+                <div className="absolute bottom-0 left-0 right-0 p-3">
+                  <h4 className="text-white font-bold uppercase text-xs">
+                    {item.title}
+                  </h4>
+                </div>
+              </div>
+              <div className="p-3 bg-white">
+                <p className="text-gray-600 text-xs">{item.description}</p>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -97,7 +140,7 @@ export function Gallery() {
           className="text-center mt-10"
         >
           <p className="text-gray-500">
-            Zobrazené obrázky sú ilustračné. <strong className="text-gray-700">Vyrábame gumové zmesi a receptúry</strong> – finálne produkty vznikajú u našich partnerov alebo priamo u vás.
+            Zobrazené obrázky sú ilustračné. <strong className="text-gray-700">Zmes vyvinieme na mieru a hotové výlisky vyrobíme na vlastných lisoch</strong> – ak máte vlastnú výrobu, dodáme vám aj samotnú zmes.
           </p>
         </motion.div>
       </div>

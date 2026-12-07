@@ -1,10 +1,14 @@
 # RUBBER 24 s.r.o.
 
-> Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru. Od roku 2016 dodávame materiálové riešenia pre priemysel, automotive a námorné aplikácie.
+> Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové gumové výlisky. Od roku 2016 dodávame materiálové riešenia a výrobky pre priemysel, automotive a námorné aplikácie.
 
 ## Čo robíme
 
-RUBBER 24 je špecializovaná firma na **vývoj gumových zmesí a receptúr** podľa požiadaviek zákazníka. Nevyrábame finálne produkty – vytvárame optimálne materiálové riešenia, ktoré naši partneri alebo priamo zákazníci používajú vo svojej výrobe.
+RUBBER 24 vyvíja **gumové zmesi a receptúry** podľa požiadaviek zákazníka a z nich **lisuje hotové gumové výrobky** – podošvy, rohože, tesnenia a ďalšie prvky podľa potrieb zákazníka. Zákazníkom s vlastnou výrobou dodávame aj samotnú zmes.
+
+## Výroba a strojový park
+
+Strojový park tvoria dva lisy na lisovanie a vulkanizáciu gumy, na ktorých vyrábame podošvy, rohože, tesnenia a ďalšie výlisky podľa potrieb zákazníka.
 
 ## Certifikácia SK CRIS
 
@@ -21,15 +25,22 @@ Sme certifikovaný subjekt v systéme SK CRIS (Slovenský informačný systém o
 - **Konzultácia materiálu** - poradenstvo pri výbere vhodného typu gumy
 - **Optimalizácia zmesí** - zlepšovanie existujúcich receptúr
 - **Prototypovanie** - výroba vzoriek na overenie vlastností
+- **Lisovanie gumových výrobkov** - výroba hotových výliskov z našich zmesí
 - **Technická podpora** - podpora počas celého procesu vývoja
 - **Reverzné inžinierstvo** - analýza existujúcich materiálov
 
-## Pre aké produkty vyvíjame zmesi
+## Čo vyrábame
+
+- **Podošvy** - lisované gumové podošvy s protišmykovým dezénom
+- **Gumové rohože** - s vysokou odolnosťou voči opotrebeniu a olejom
+- **Tesnenia** - s presnou tvrdosťou a chemickou odolnosťou
+- **Výlisky na mieru** - ďalšie gumové prvky podľa výkresu alebo vzorky zákazníka
+
+## Zmesi vyvíjame aj pre
 
 - **Nárazníky na lode** - zmesi odolné voči morskej vode a UV žiareniu
 - **Autorohože** - receptúry s vysokou odolnosťou voči opotrebeniu
 - **Zásterky na nákladné autá** - zmesi odolné voči mrazu a mechanickému namáhaniu
-- **Tesnenia** - zmesi s presnou tvrdosťou a chemickou odolnosťou
 - **Tlmiče vibrácií** - receptúry s optimálnymi tlmiacimi vlastnosťami
 - **Gumové profily** - zmesi pre extrudované profily
 
@@ -50,6 +61,7 @@ Pracujeme s rôznymi druhmi gumy:
 3. Výroba vzorky na overenie vlastností
 4. Optimalizácia podľa spätnej väzby
 5. Finálna receptúra a technická podpora
+6. Výroba – výroba formy, lisovanie a vulkanizácia, výstupná kontrola, dodanie
 
 ## Kontakt
 

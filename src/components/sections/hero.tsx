@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Cog, Factory, Headphones, ArrowRight, FileText, FlaskConical } from "lucide-react";
+import { Cog, Factory, Headphones, ArrowRight, FileText, FlaskConical, Stamp } from "lucide-react";
 
 const benefits = [
   {
@@ -15,6 +15,11 @@ const benefits = [
     icon: Factory,
     title: "Výroba zmesí",
     description: "Presné technické parametre",
+  },
+  {
+    icon: Stamp,
+    title: "Lisovanie gumových výrobkov",
+    description: "Hotové výlisky z našich zmesí",
   },
   {
     icon: Headphones,
@@ -78,13 +83,13 @@ export function Hero() {
             </h1>
             
             <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-xl">
-              Navrhujeme a vyrábame gumové zmesi s technickými parametrami 
-              presne podľa vašich požiadaviek. Špecializujeme sa na vývoj 
+              Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové
+              gumové výlisky. Špecializujeme sa na vývoj
               receptúr pre priemysel, automotive a námorné aplikácie.
             </p>
 
             {/* Benefits */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               {benefits.map((benefit, index) => (
                 <motion.div
                   key={benefit.title}
