@@ -75,9 +75,13 @@ export function Hero() {
             </motion.div>
             
             <h1 className="heading-xl mb-6">
-              Výskum a vývoj
+              Vývoj a výroba
               <br />
-              <span className="text-orange-500">gumových zmesí</span>
+              <span className="text-orange-500">
+                gumových zmesí
+                <br />
+                a výliskov
+              </span>
               <br />
               na mieru
             </h1>

@@ -4,14 +4,14 @@ import { ProductCategories } from "@/components/sections/product-categories";
 import { Gallery, Industries } from "@/components/sections";
 
 export const metadata: Metadata = {
-  title: "Riešenia | RUBBER 24 - Vývoj gumových zmesí na mieru",
+  title: "Riešenia | RUBBER 24 - Gumové zmesi a výlisky na mieru",
   description: "Vyvíjame gumové zmesi na mieru a lisujeme z nich hotové gumové výrobky – podošvy, rohože, tesnenia a ďalšie prvky. Zmesi vyvíjame aj pre námorné aplikácie, automotive, nákladnú dopravu a priemysel.",
   keywords: ["gumové zmesi", "vývoj receptúr", "lisovanie gumy", "gumové výlisky", "námorné aplikácie", "automotive guma", "priemyselné zmesi", "EPDM", "NBR"],
   alternates: {
     canonical: "https://rubber24.sk/produkty",
   },
   openGraph: {
-    title: "Riešenia | RUBBER 24 - Vývoj gumových zmesí na mieru",
+    title: "Riešenia | RUBBER 24 - Gumové zmesi a výlisky na mieru",
     description: "Vyvíjame gumové zmesi na mieru a lisujeme z nich hotové gumové výrobky – podošvy, rohože, tesnenia a ďalšie prvky.",
     url: "https://rubber24.sk/produkty",
   },
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Vývoj gumových zmesí a receptúr",
-  "description": "Špecializovaný vývoj gumových zmesí a receptúr na mieru pre rôzne priemyselné aplikácie",
+  "name": "Vývoj gumových zmesí a lisovanie gumových výrobkov",
+  "description": "Vývoj gumových zmesí a receptúr na mieru a lisovanie hotových gumových výrobkov pre rôzne priemyselné aplikácie",
   "url": "https://rubber24.sk/produkty",
   "provider": {
     "@type": "Organization",

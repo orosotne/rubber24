@@ -28,8 +28,8 @@ export function Footer() {
               RUBBER 24
             </div>
             <p className="text-gray-300 mb-4 max-w-md">
-              Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru. Od roku 2016 
-              dodávame materiálové riešenia pre priemysel, automotive a námorné aplikácie.
+              Vyvíjame gumové zmesi na mieru a lisujeme z nich hotové gumové výrobky. Od roku 2016 
+              dodávame materiálové riešenia a výrobky pre priemysel, automotive a námorné aplikácie.
             </p>
             
             {/* SK CRIS Badge */}

@@ -55,6 +55,50 @@ const applications = [
   },
 ];
 
+function Tile({
+  item,
+  index,
+  small,
+}: {
+  item: (typeof products)[number];
+  index: number;
+  small?: boolean;
+}) {
+  const Title = small ? "h4" : "h3";
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.4, delay: index * 0.1 }}
+      className="bg-white border-2 border-black shadow-brutal-sm overflow-hidden group"
+    >
+      <div className={`relative overflow-hidden ${small ? "h-32" : "h-48"}`}>
+        <Image
+          src={item.image}
+          alt={item.title}
+          fill
+          sizes={
+            small
+              ? "(min-width: 1280px) 240px, (min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
+              : "(min-width: 1280px) 300px, (min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+          }
+          className="object-cover transition-transform duration-500 group-hover:scale-110"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent transition-opacity duration-300 group-hover:from-black/50" />
+        <div className={`absolute bottom-0 left-0 right-0 ${small ? "p-3" : "p-4"}`}>
+          <Title className={`text-white font-bold uppercase ${small ? "text-xs" : "text-sm"}`}>
+            {item.title}
+          </Title>
+        </div>
+      </div>
+      <div className={`bg-white ${small ? "p-3" : "p-4"}`}>
+        <p className={`text-gray-600 ${small ? "text-xs" : "text-sm"}`}>{item.description}</p>
+      </div>
+    </motion.div>
+  );
+}
+
 export function Gallery() {
   return (
     <section className="section-light py-16 md:py-24">
@@ -68,32 +112,7 @@ export function Gallery() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((product, index) => (
-            <motion.div
-              key={product.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.4, delay: (index % 4) * 0.1 }}
-              className="bg-white border-2 border-black shadow-brutal-sm overflow-hidden group"
-            >
-              <div className="relative h-48 overflow-hidden">
-                <Image
-                  src={product.image}
-                  alt={product.title}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent transition-opacity duration-300 group-hover:from-black/50" />
-                <div className="absolute bottom-0 left-0 right-0 p-4">
-                  <h3 className="text-white font-bold uppercase text-sm">
-                    {product.title}
-                  </h3>
-                </div>
-              </div>
-              <div className="p-4 bg-white">
-                <p className="text-gray-600 text-sm">{product.description}</p>
-              </div>
-            </motion.div>
+            <Tile key={product.title} item={product} index={index} />
           ))}
         </div>
 
@@ -103,32 +122,7 @@ export function Gallery() {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
           {applications.map((item, index) => (
-            <motion.div
-              key={item.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.4, delay: (index % 5) * 0.1 }}
-              className="bg-white border-2 border-black shadow-brutal-sm overflow-hidden group"
-            >
-              <div className="relative h-32 overflow-hidden">
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent transition-opacity duration-300 group-hover:from-black/50" />
-                <div className="absolute bottom-0 left-0 right-0 p-3">
-                  <h4 className="text-white font-bold uppercase text-xs">
-                    {item.title}
-                  </h4>
-                </div>
-              </div>
-              <div className="p-3 bg-white">
-                <p className="text-gray-600 text-xs">{item.description}</p>
-              </div>
-            </motion.div>
+            <Tile key={item.title} item={item} index={index} small />
           ))}
         </div>
 

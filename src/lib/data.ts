@@ -64,3 +64,39 @@ export const materials = [
   { name: "CR (Neoprén)", description: "Odolnosť voči ozónu a poveternosti" },
   { name: "FKM (Viton)", description: "Chemická a tepelná odolnosť" },
 ];
+
+// Jeden zdroj pre FAQ sekciu aj FAQPage JSON-LD na /kontakt
+export const faqItems = [
+  {
+    question: "Čo potrebujete na prípravu cenovej ponuky?",
+    answer: "Na prípravu ponuky potrebujeme informácie o požadovaných vlastnostiach materiálu: tvrdosť, chemická odolnosť, tepelná odolnosť, mechanické vlastnosti. Ideálne aj popis aplikácie a podmienok použitia. Ak máte existujúci materiál na analýzu, radi ho preštudujeme. Pri hotových výrobkoch nám pomôže aj výkres alebo vzorka.",
+  },
+  {
+    question: "Vyrábate aj hotové gumové výrobky?",
+    answer: "Áno. Zo zmesí, ktoré vyvinieme, lisujeme na vlastných lisoch hotové gumové výrobky – podošvy, rohože, tesnenia a ďalšie výlisky podľa výkresu alebo vzorky zákazníka. Ak máte vlastnú výrobu, dodáme vám aj samotnú zmes.",
+  },
+  {
+    question: "Vyvíjate aj malé vzorky alebo prototypy?",
+    answer: "Áno, štandardne začíname vývojom vzorky na overenie vlastností materiálu. Vzorka slúži na testovanie pred finálnym odovzdaním receptúry a pred spustením výroby. Cena vzorky sa líši podľa náročnosti vývoja.",
+  },
+  {
+    question: "Dokážete analyzovať existujúci materiál?",
+    answer: "Áno, dokážeme analyzovať existujúci gumový materiál a vytvoriť jeho ekvivalent alebo vylepšenú verziu. Toto je vhodné keď potrebujete nahradiť materiál od nedostupného dodávateľa alebo chcete zlepšiť jeho vlastnosti.",
+  },
+  {
+    question: "Aké sú typické dodacie lehoty?",
+    answer: "Vývoj receptúry trvá typicky 2-4 týždne v závislosti od náročnosti požiadaviek. Jednoduché modifikácie existujúcich zmesí môžu byť rýchlejšie. Pri lisovaní hotových výrobkov závisí termín od výroby formy a veľkosti zákazky. Presný termín potvrdíme po posúdení zadania.",
+  },
+  {
+    question: "Ako prebieha spolupráca?",
+    answer: "Po prijatí zadania analyzujeme požiadavky a navrhneme postup. Vytvoríme vzorku na testovanie, ktorú vám pošleme na schválenie. Na základe spätnej väzby upravíme receptúru. Po finálnom schválení odovzdáme kompletnú technickú dokumentáciu a na želanie vyrobíme formu a vylisujeme hotové výrobky.",
+  },
+  {
+    question: "Pre aké objemy vyvíjate zmesi?",
+    answer: "Vyvíjame receptúry pre akékoľvek objemy - od malých špecializovaných aplikácií až po veľkosériovú výrobu. Receptúra je škálovateľná: hotové výrobky z nej vylisujeme na vlastných lisoch, alebo vám dodáme zmes pre vašu vlastnú výrobu.",
+  },
+  {
+    question: "Aké materiály používate?",
+    answer: "Pracujeme s rôznymi druhmi gumy: prírodná guma (NR), NBR (odolná voči olejom), EPDM (odolná voči poveternostným vplyvom a UV), silikón (tepelná odolnosť), CR, FKM a ďalšie. Poradíme s výberom vhodného materiálu pre vašu aplikáciu.",
+  },
+];

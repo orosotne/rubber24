@@ -12,9 +12,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rubber24.sk"),
-  title: "RUBBER 24 | Vývoj gumových zmesí a receptúr na mieru",
+  title: "RUBBER 24 | Vývoj gumových zmesí a lisovanie výrobkov",
   description: "Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové gumové výlisky – podošvy, rohože, tesnenia a ďalšie prvky pre priemysel, automotive a námorné aplikácie.",
-  keywords: ["gumové zmesi", "vývoj receptúr", "gumové materiály", "priemyselná guma", "EPDM", "NBR", "silikón", "technická guma", "RUBBER 24"],
+  keywords: ["gumové zmesi", "vývoj receptúr", "lisovanie gumy", "gumové výlisky", "gumové materiály", "priemyselná guma", "EPDM", "NBR", "silikón", "technická guma", "RUBBER 24"],
   authors: [{ name: "RUBBER 24 s.r.o." }],
   creator: "RUBBER 24 s.r.o.",
   publisher: "RUBBER 24 s.r.o.",
@@ -39,21 +39,21 @@ export const metadata: Metadata = {
     locale: "sk_SK",
     url: "https://rubber24.sk",
     siteName: "RUBBER 24",
-    title: "RUBBER 24 | Vývoj gumových zmesí a receptúr na mieru",
-    description: "Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru pre priemysel, automotive a námorné aplikácie.",
+    title: "RUBBER 24 | Vývoj gumových zmesí a lisovanie výrobkov",
+    description: "Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové gumové výlisky pre priemysel, automotive a námorné aplikácie.",
     images: [
       {
         url: '/opengraph-image',
         width: 1200,
         height: 630,
-        alt: 'RUBBER 24 - Vývoj gumových zmesí a receptúr na mieru',
+        alt: 'RUBBER 24 - Vývoj gumových zmesí a lisovanie výrobkov',
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RUBBER 24 | Vývoj gumových zmesí a receptúr na mieru",
-    description: "Špecializujeme sa na vývoj gumových zmesí a receptúr na mieru.",
+    title: "RUBBER 24 | Vývoj gumových zmesí a lisovanie výrobkov",
+    description: "Navrhujeme gumové zmesi na mieru a vyrábame z nich hotové gumové výlisky.",
     images: ['/opengraph-image'],
   },
   robots: {
@@ -162,7 +162,7 @@ const websiteSchema = {
   "@id": "https://rubber24.sk/#website",
   "url": "https://rubber24.sk",
   "name": "RUBBER 24",
-  "description": "Vývoj gumových zmesí a receptúr na mieru",
+  "description": "Vývoj gumových zmesí a lisovanie gumových výrobkov na mieru",
   "publisher": {
     "@id": "https://rubber24.sk/#organization"
   },

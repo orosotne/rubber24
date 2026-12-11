@@ -8,7 +8,8 @@ import {
   Beaker, 
   FileSearch, 
   MessageSquare,
-  Wrench
+  Wrench,
+  Stamp
 } from "lucide-react";
 
 const services = [
@@ -48,6 +49,13 @@ const services = [
     description: "Poskytujeme odbornú podporu počas celého procesu vývoja. Pomáhame s optimalizáciou receptúry pre vašu aplikáciu.",
     accent: false,
   },
+  {
+    icon: Stamp,
+    title: "Lisovanie gumových výrobkov",
+    description: "Z vyvinutých zmesí lisujeme na vlastných lisoch hotové výrobky – podošvy, rohože, tesnenia a ďalšie výlisky podľa výkresu alebo vzorky. Zabezpečíme výrobu formy, lisovanie, vulkanizáciu aj výstupnú kontrolu.",
+    accent: true,
+    wide: true,
+  },
 ];
 
 export function Services() {
@@ -71,7 +79,7 @@ export function Services() {
               transition={{ duration: 0.4, delay: index * 0.1 }}
               className={`brutal-card p-6 md:p-8 transition-all duration-200 ${
                 service.accent ? "bg-orange-500" : "bg-white"
-              }`}
+              } ${service.wide ? "md:col-span-2 lg:col-span-3" : ""}`}
             >
               <div
                 className={`inline-flex items-center justify-center w-14 h-14 mb-6 border-2 border-black ${

@@ -323,7 +323,7 @@ export async function POST(request: NextRequest) {
             <div class="container">
               <div class="header">
                 <h1>RUBBER 24</h1>
-                <p style="margin: 10px 0 0 0; font-size: 12px; color: #ccc;">Vývoj gumových zmesí a receptúr na mieru</p>
+                <p style="margin: 10px 0 0 0; font-size: 12px; color: #ccc;">Vývoj gumových zmesí a lisovanie výrobkov</p>
               </div>
               
               <div class="content">

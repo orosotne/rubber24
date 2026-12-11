@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
-export const alt = 'RUBBER 24 - Vývoj gumových zmesí a receptúr na mieru';
+export const alt = 'RUBBER 24 - Vývoj gumových zmesí a lisovanie výrobkov';
 export const size = {
   width: 1200,
   height: 1200,
@@ -101,7 +101,7 @@ export default async function Image() {
               textAlign: 'center',
             }}
           >
-            Vývoj gumových zmesí a receptúr na mieru
+            Vývoj gumových zmesí a lisovanie výrobkov
           </div>
           <div
             style={{

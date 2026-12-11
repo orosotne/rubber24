@@ -56,12 +56,11 @@ Pracujeme s rôznymi druhmi gumy:
 
 ## Proces spolupráce
 
-1. Konzultácia a analýza požiadaviek
-2. Návrh receptúry a technická dokumentácia
-3. Výroba vzorky na overenie vlastností
-4. Optimalizácia podľa spätnej väzby
-5. Finálna receptúra a technická podpora
-6. Výroba – výroba formy, lisovanie a vulkanizácia, výstupná kontrola, dodanie
+1. Zadanie požiadavky – konzultácia a analýza požadovaných vlastností
+2. Návrh receptúry – materiál, tvrdosť, odolnosti a ďalšie parametre
+3. Vzorka a testovanie – výroba vzorky a doladenie podľa spätnej väzby
+4. Finálna receptúra – technická dokumentácia a technická podpora
+5. Výroba – výroba formy, lisovanie a vulkanizácia, výstupná kontrola, dodanie
 
 ## Kontakt
 

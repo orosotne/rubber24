@@ -34,9 +34,9 @@ src/
 
 1. **Hero** - Hlavný banner s H1, benefitmi a CTA
 2. **O nás** - História firmy a produktové kategórie
-3. **Služby** - 6 kariet so službami
+3. **Služby** - 7 kariet so službami
 4. **Odvetvia** - Pre koho pracujeme
-5. **Proces** - 4 kroky spolupráce
+5. **Proces** - 5 krokov spolupráce
 6. **Kvalita** - Kontrola kvality a certifikácie
 7. **Galéria** - Ukážky produktov
 8. **FAQ** - Časté otázky
