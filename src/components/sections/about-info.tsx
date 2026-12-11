@@ -78,6 +78,7 @@ export function AboutInfo() {
                 src="/generated/about-production.png"
                 alt="Laboratórium vývoja gumových zmesí"
                 fill
+                sizes="(min-width: 1280px) 568px, (min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
             </div>

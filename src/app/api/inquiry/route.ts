@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { Resend } from 'resend'
+import { allowedAttachmentExtensions, productTypes } from '@/lib/data'
 
 // reCAPTCHA configuration
 const RECAPTCHA_SECRET_KEY = process.env.RECAPTCHA_SECRET_KEY
@@ -65,31 +66,8 @@ const supabase = createClient(
 
 const resend = new Resend(process.env.RESEND_API_KEY)
 
-// Allowed file types
-const ALLOWED_FILE_TYPES = [
-  'application/pdf',
-  'image/jpeg',
-  'image/jpg', 
-  'image/png',
-  'image/webp',
-  'application/acad', // DWG
-  'application/x-acad',
-  'application/dwg',
-  'image/vnd.dwg',
-]
-
 // Max file size: 10MB
 const MAX_FILE_SIZE = 10 * 1024 * 1024
-
-// Mapovanie typov produktov na slovenské názvy
-const productTypeLabels: Record<string, string> = {
-  naraznik: 'Nárazníky na lode',
-  rohoz: 'Autorohože',
-  zasterka: 'Zásterky na nákladné autá',
-  tesnenie: 'Tesnenia',
-  tlmic: 'Tlmiče vibrácií',
-  ine: 'Iné',
-}
 
 export async function POST(request: NextRequest) {
   try {
@@ -154,8 +132,16 @@ export async function POST(request: NextRequest) {
         )
       }
 
+      // Validácia typu súboru – podľa prípony, lebo DWG nemá spoľahlivý MIME typ
+      const fileExtension = file.name.split('.').pop()?.toLowerCase()
+      if (!fileExtension || !allowedAttachmentExtensions.includes(fileExtension)) {
+        return NextResponse.json(
+          { error: `Nepovolený typ súboru. Povolené sú: ${allowedAttachmentExtensions.join(', ')}` },
+          { status: 400 }
+        )
+      }
+
       // Generovanie unikátneho názvu súboru
-      const fileExtension = file.name.split('.').pop()
       const fileName = `${Date.now()}-${Math.random().toString(36).substring(7)}.${fileExtension}`
       
       const { data: uploadData, error: uploadError } = await supabase.storage
@@ -199,7 +185,9 @@ export async function POST(request: NextRequest) {
     }
 
     // Získanie čitateľného názvu typu produktu
-    const productTypeLabel = productType ? productTypeLabels[productType] || productType : null
+    const productTypeLabel = productType
+      ? productTypes.find((type) => type.value === productType)?.label || productType
+      : null
 
     // Odoslanie emailov (paralelne)
     const emailPromises = []

@@ -58,6 +58,7 @@ export function ProductCategories() {
                   src={category.image}
                   alt={category.title}
                   fill
+                  sizes="(min-width: 1280px) 592px, (min-width: 768px) 50vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-black/40 transition-opacity duration-300 group-hover:bg-black/30" />

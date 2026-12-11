@@ -52,9 +52,13 @@ export const productTypes = [
   { value: "zmesi-automotive", label: "Zmesi pre automotive" },
   { value: "zmesi-nakladna", label: "Zmesi pre nákladnú dopravu" },
   { value: "zmesi-priemysel", label: "Zmesi pre priemyselné komponenty" },
+  { value: "lisovanie", label: "Lisovanie gumových výrobkov" },
   { value: "konzultacia", label: "Konzultácia materiálu" },
   { value: "ine", label: "Iné" },
 ];
+
+// Povolené prípony príloh – kontroluje formulár aj API
+export const allowedAttachmentExtensions = ["pdf", "dwg", "jpg", "jpeg", "png", "webp"];
 
 export const materials = [
   { name: "Prírodná guma (NR)", description: "Vysoká elasticita a pevnosť v ťahu" },

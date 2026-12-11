@@ -143,6 +143,7 @@ export function Hero() {
                   src="/generated/hero-industrial.png"
                   alt="Laboratórium vývoja gumových zmesí"
                   fill
+                  sizes="(min-width: 1280px) 576px, (min-width: 1024px) 50vw, 100vw"
                   className="object-cover"
                   priority
                 />

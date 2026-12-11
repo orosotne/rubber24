@@ -27,7 +27,7 @@ import {
   X,
   FileText
 } from "lucide-react";
-import { companyInfo, productTypes } from "@/lib/data";
+import { allowedAttachmentExtensions, companyInfo, productTypes } from "@/lib/data";
 
 const contactInfo = [
   {
@@ -56,7 +56,6 @@ const contactInfo = [
 ];
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
-const ALLOWED_EXTENSIONS = ['pdf', 'dwg', 'jpg', 'jpeg', 'png', 'webp'];
 const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
 
 type SubmitStatus = 'idle' | 'loading' | 'success' | 'error';
@@ -108,8 +107,8 @@ export function Contact() {
 
   const validateFile = (file: File): string | null => {
     const extension = file.name.split('.').pop()?.toLowerCase();
-    if (!extension || !ALLOWED_EXTENSIONS.includes(extension)) {
-      return `Nepovolený typ súboru. Povolené sú: ${ALLOWED_EXTENSIONS.join(', ')}`;
+    if (!extension || !allowedAttachmentExtensions.includes(extension)) {
+      return `Nepovolený typ súboru. Povolené sú: ${allowedAttachmentExtensions.join(', ')}`;
     }
     if (file.size > MAX_FILE_SIZE) {
       return 'Súbor je príliš veľký. Maximálna veľkosť je 10MB.';

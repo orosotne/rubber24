@@ -156,7 +156,7 @@ export default function PrivacyPolicyPage() {
                 <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
                   <li><strong>Prístup</strong> k vašim osobným údajom</li>
                   <li><strong>Opravu</strong> nesprávnych alebo neúplných údajov</li>
-                  <li><strong>Vymazanie</strong> údajov („právo byť zabudnutý")</li>
+                  <li><strong>Vymazanie</strong> údajov („právo byť zabudnutý“)</li>
                   <li><strong>Obmedzenie</strong> spracovania</li>
                   <li><strong>Prenosnosť</strong> údajov</li>
                   <li><strong>Námietku</strong> proti spracovaniu založenému na oprávnenom záujme</li>
